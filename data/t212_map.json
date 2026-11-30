@@ -41,5 +41,6 @@
   "YNDX_US_EQ": "NBIS",
   "NVDA_US_EQ": "NVDA",
   "CLS_US_EQ": "CLS",
-  "SPCX_US_EQ": "SPCX"
+  "SPCX_US_EQ": "SPCX",
+  "IPOE_US_EQ": "SOFI"
 }

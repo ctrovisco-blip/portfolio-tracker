@@ -334,5 +334,13 @@
     "exchange": "",
     "cur": "$",
     "yf": "SPCX"
+  },
+  "SOFI": {
+    "name": "SoFi Technologies, Inc.",
+    "sector": "Outro",
+    "flag": "🇺🇸",
+    "exchange": "NYSE",
+    "cur": "$",
+    "yf": "SOFI"
   }
 }

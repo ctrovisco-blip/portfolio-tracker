@@ -7,8 +7,8 @@
     "exchange": "Xetra",
     "qty": 8.787208,
     "avgPrice": 108.6113,
-    "curPrice": 106.72,
-    "ppl": -16.62,
+    "curPrice": 107.42,
+    "ppl": -10.47,
     "cur": "€",
     "buyDates": [
       "2024-10-13",
@@ -45,8 +45,8 @@
     "exchange": "Xetra",
     "qty": 29.963005,
     "avgPrice": 46.8972,
-    "curPrice": 42.97,
-    "ppl": -117.67,
+    "curPrice": 43.712,
+    "ppl": -95.44,
     "cur": "€",
     "buyDates": [
       "2026-05-28",
@@ -66,8 +66,8 @@
     "exchange": "NASDAQ",
     "qty": 7.0,
     "avgPrice": 151.6514,
-    "curPrice": 150.49,
-    "ppl": -2.59,
+    "curPrice": 152.03,
+    "ppl": 11.89,
     "cur": "$",
     "buyDates": [
       "2026-11-12",
@@ -83,8 +83,8 @@
     "exchange": "Xetra",
     "qty": 16.73562,
     "avgPrice": 59.7528,
-    "curPrice": 70.04,
-    "ppl": 172.16,
+    "curPrice": 70.08,
+    "ppl": 172.83,
     "cur": "€",
     "buyDates": [
       "2026-05-28",
@@ -95,27 +95,6 @@
     ]
   },
   {
-    "ticker": "O",
-    "name": "Realty Income",
-    "sector": "REIT",
-    "flag": "🇺🇸",
-    "exchange": "NYSE",
-    "qty": 19.7513,
-    "avgPrice": 61.2208,
-    "curPrice": 60.51,
-    "ppl": 51.03,
-    "cur": "$",
-    "buyDates": [
-      "2026-06-04",
-      "2026-08-05",
-      "2026-08-14",
-      "2026-09-08",
-      "2026-09-15",
-      "2026-10-15",
-      "2026-11-13"
-    ]
-  },
-  {
     "ticker": "PG",
     "name": "Procter & Gamble",
     "sector": "Consumer Staples",
@@ -123,8 +102,8 @@
     "exchange": "NYSE",
     "qty": 4.210928,
     "avgPrice": 141.6006,
-    "curPrice": 172.86,
-    "ppl": 151.14,
+    "curPrice": 172.96,
+    "ppl": 154.69,
     "cur": "$",
     "buyDates": [
       "2026-06-03",
@@ -148,8 +127,8 @@
     "exchange": "Xetra",
     "qty": 3.894118,
     "avgPrice": 223.4755,
-    "curPrice": 252.25,
-    "ppl": 112.05,
+    "curPrice": 250.5,
+    "ppl": 105.24,
     "cur": "€",
     "buyDates": [
       "2026-05-28",
@@ -166,8 +145,8 @@
     "exchange": "Euronext AMS",
     "qty": 34.644852,
     "avgPrice": 110.2207,
-    "curPrice": 128.92,
-    "ppl": 647.83,
+    "curPrice": 130.71,
+    "ppl": 709.85,
     "cur": "€",
     "buyDates": [
       "2024-10-13",
@@ -204,8 +183,8 @@
     "exchange": "LSE",
     "qty": 88.132205,
     "avgPrice": 1021.8486,
-    "curPrice": 1310.0,
-    "ppl": 333.22,
+    "curPrice": 1320.4,
+    "ppl": 345.14,
     "cur": "p",
     "buyDates": [
       "2024-10-12",
@@ -228,8 +207,8 @@
     "exchange": "Xetra",
     "qty": 1.154478,
     "avgPrice": 415.7725,
-    "curPrice": 610.4,
-    "ppl": 224.69,
+    "curPrice": 607.4,
+    "ppl": 221.23,
     "cur": "€",
     "buyDates": [
       "2026-06-02",
@@ -244,8 +223,8 @@
     "exchange": "",
     "qty": 45.770627,
     "avgPrice": 26.5819,
-    "curPrice": 25.12,
-    "ppl": -9.25,
+    "curPrice": 24.59,
+    "ppl": -26.54,
     "cur": "$",
     "buyDates": [
       "2026-06-24",
@@ -265,8 +244,8 @@
     "exchange": "",
     "qty": 3.145131,
     "avgPrice": 158.9759,
-    "curPrice": 94.94,
-    "ppl": -201.4,
+    "curPrice": 99.86,
+    "ppl": -185.93,
     "cur": "€",
     "buyDates": [
       "2026-07-08"
@@ -280,8 +259,8 @@
     "exchange": "Xetra",
     "qty": 5.0,
     "avgPrice": 220.58,
-    "curPrice": 257.9,
-    "ppl": 186.6,
+    "curPrice": 256.7,
+    "ppl": 180.6,
     "cur": "€",
     "buyDates": [
       "2026-10-01",
@@ -296,8 +275,8 @@
     "exchange": "",
     "qty": 4.0,
     "avgPrice": 337.36,
-    "curPrice": 322.96,
-    "ppl": -22.08,
+    "curPrice": 322.31,
+    "ppl": -18.86,
     "cur": "$",
     "buyDates": [
       "2025-11-18",
@@ -314,8 +293,8 @@
     "exchange": "",
     "qty": 13.0,
     "avgPrice": 84.3354,
-    "curPrice": 84.75,
-    "ppl": 23.21,
+    "curPrice": 84.27,
+    "ppl": 22.26,
     "cur": "$",
     "buyDates": [
       "2026-11-06"
@@ -329,8 +308,8 @@
     "exchange": "",
     "qty": 7.0,
     "avgPrice": 151.1757,
-    "curPrice": 89.46,
-    "ppl": -382.26,
+    "curPrice": 95.29,
+    "ppl": -342.05,
     "cur": "$",
     "buyDates": [
       "2026-11-11",
@@ -345,8 +324,8 @@
     "exchange": "",
     "qty": 3.0,
     "avgPrice": 247.8367,
-    "curPrice": 203.24,
-    "ppl": -115.61,
+    "curPrice": 219.37,
+    "ppl": -68.5,
     "cur": "$",
     "buyDates": [
       "2026-11-12",
@@ -361,13 +340,28 @@
     "exchange": "",
     "qty": 2.0,
     "avgPrice": 140.63,
-    "curPrice": 133.59,
-    "ppl": -10.88,
+    "curPrice": 137.04,
+    "ppl": -3.38,
     "cur": "$",
     "buyDates": [
       "2026-06-12",
       "2026-11-14",
       "2026-11-16"
+    ]
+  },
+  {
+    "ticker": "SOFI",
+    "name": "SoFi Technologies, Inc.",
+    "sector": "Outro",
+    "flag": "🇺🇸",
+    "exchange": "NYSE",
+    "qty": 75.0,
+    "avgPrice": 13.42,
+    "curPrice": 13.49,
+    "ppl": 4.66,
+    "cur": "$",
+    "buyDates": [
+      "2026-11-30"
     ]
   }
 ]
