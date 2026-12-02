@@ -144,11 +144,25 @@ for o in all_orders:
     if date:
         buy_dates.setdefault(display, set()).add(date)
 
-# Merge buy dates: initialFillDate + order history, deduped & sorted
+# Merge buy dates: initialFillDate + order history, deduped & sorted.
+# initialFillDate da T212 = primeira execução da posição ACTUAL: se a posição
+# foi vendida na totalidade e reaberta, aponta para a reabertura. Compras
+# anteriores a essa data pertencem a uma posição já fechada e são descartadas,
+# para que "1.ª compra" e "Dias carteira" contem desde a reabertura.
+# (Não dá para detectar a venda total pelas ordens: as antigas, por valor em €,
+# não trazem a quantidade executada.)
 for display, pos in pos_map.items():
     dates = set(buy_dates.get(display, set()))
     init = pos.pop("initialFillDate", "")
     if init:
+        old = sorted(d for d in dates if d < init)
+        # Ordem criada ao fim de semana só executa no dia útil seguinte:
+        # uma ordem até 4 dias antes do init é a própria abertura da posição.
+        reopened = [d for d in old if (datetime.fromisoformat(init) - datetime.fromisoformat(d)).days > 4]
+        if reopened:
+            print(f"  {display}: posição reaberta a {init} — ignoradas {len(reopened)} "
+                  f"data(s) de compra de posição anterior já fechada ({reopened[0]} … {reopened[-1]})")
+        dates = {d for d in dates if d >= init}
         dates.add(init)
     pos["buyDates"] = sorted(dates)
     pos.pop("_t212", None)
