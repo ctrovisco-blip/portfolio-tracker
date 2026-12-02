@@ -66,8 +66,8 @@
     "exchange": "NASDAQ",
     "qty": 7.0,
     "avgPrice": 151.6514,
-    "curPrice": 156.72,
-    "ppl": 44.51,
+    "curPrice": 156.85,
+    "ppl": 45.43,
     "cur": "$",
     "buyDates": [
       "2026-11-12",
@@ -102,8 +102,8 @@
     "exchange": "NYSE",
     "qty": 4.210928,
     "avgPrice": 141.6006,
-    "curPrice": 171.9,
-    "ppl": 152.21,
+    "curPrice": 171.98,
+    "ppl": 152.58,
     "cur": "$",
     "buyDates": [
       "2026-06-03",
@@ -184,7 +184,7 @@
     "qty": 88.132205,
     "avgPrice": 1021.8486,
     "curPrice": 1344.8,
-    "ppl": 371.55,
+    "ppl": 371.56,
     "cur": "p",
     "buyDates": [
       "2024-10-12",
@@ -224,7 +224,7 @@
     "qty": 45.770627,
     "avgPrice": 26.5819,
     "curPrice": 24.6,
-    "ppl": -23.59,
+    "ppl": -23.51,
     "cur": "$",
     "buyDates": [
       "2026-06-24",
@@ -275,8 +275,8 @@
     "exchange": "",
     "qty": 4.0,
     "avgPrice": 337.36,
-    "curPrice": 324.49,
-    "ppl": -7.94,
+    "curPrice": 324.35,
+    "ppl": -8.36,
     "cur": "$",
     "buyDates": [
       "2025-11-18",
@@ -294,7 +294,7 @@
     "qty": 13.0,
     "avgPrice": 84.3354,
     "curPrice": 85.51,
-    "ppl": 39.56,
+    "ppl": 39.65,
     "cur": "$",
     "buyDates": [
       "2026-11-06"
@@ -308,8 +308,8 @@
     "exchange": "",
     "qty": 7.0,
     "avgPrice": 151.1757,
-    "curPrice": 101.5,
-    "ppl": -300.52,
+    "curPrice": 102.0,
+    "ppl": -297.24,
     "cur": "$",
     "buyDates": [
       "2026-11-11",
@@ -325,7 +325,7 @@
     "qty": 3.0,
     "avgPrice": 247.8367,
     "curPrice": 228.94,
-    "ppl": -40.59,
+    "ppl": -40.54,
     "cur": "$",
     "buyDates": [
       "2026-11-12",
@@ -340,8 +340,8 @@
     "exchange": "",
     "qty": 5.0,
     "avgPrice": 138.128,
-    "curPrice": 136.43,
-    "ppl": -4.0,
+    "curPrice": 136.48,
+    "ppl": -3.72,
     "cur": "$",
     "buyDates": [
       "2026-06-12",
@@ -358,8 +358,8 @@
     "exchange": "NYSE",
     "qty": 75.0,
     "avgPrice": 13.42,
-    "curPrice": 13.84,
-    "ppl": 31.1,
+    "curPrice": 13.83,
+    "ppl": 30.49,
     "cur": "$",
     "buyDates": [
       "2026-11-30"
