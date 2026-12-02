@@ -1018,6 +1018,12 @@ function DeployButton() {
       if (res.status === 204) {
         setStatus("ok");
         setTimeout(() => setStatus("idle"), 4000);
+      } else if (res.status === 401) {
+        // Token expirado/revogado: apagá-lo para o próximo clique pedir um novo
+        // (no telemóvel o × de remover o token está escondido)
+        localStorage.removeItem("gh_pat");
+        setToken("");
+        throw new Error("Token GitHub inválido ou expirado — foi removido. Clica de novo para introduzir um novo.");
       } else {
         const j = await res.json().catch(() => ({}));
         throw new Error(j.message || `HTTP ${res.status}`);
@@ -1083,14 +1089,15 @@ function DeployButton() {
             GitHub Personal Access Token
           </div>
           <div style={{fontSize:"9px",color:"#6b7280",marginBottom:"10px",lineHeight:1.6}}>
-            Precisa do scope <span style={{color:"#2962ff",fontFamily:"monospace"}}>repo</span>.{" "}
-            <a href="https://github.com/settings/tokens/new?scopes=repo&description=Portfolio+Deploy"
+            Recomendado: token <i>fine-grained</i> só para este repositório, com permissão{" "}
+            <span style={{color:"#2962ff",fontFamily:"monospace"}}>Actions: Read and write</span>.{" "}
+            <a href="https://github.com/settings/personal-access-tokens/new"
               target="_blank" rel="noopener"
-              style={{color:"#2962ff",textDecoration:"none"}}>Criar token Classic ↗</a>
+              style={{color:"#2962ff",textDecoration:"none"}}>Criar token ↗</a>
           </div>
           <input autoFocus value={inputVal} onChange={e=>setInput(e.target.value)}
             onKeyDown={e=>e.key==="Enter"&&handleSave()}
-            type="password" placeholder="ghp_xxxxxxxxxxxx"
+            type="password" placeholder="github_pat_… ou ghp_…"
             style={{width:"100%",background:"#131722",border:"1px solid #2a3042",borderRadius:"6px",
               padding:"6px 8px",color:"#c8ccd4",fontSize:"10px",fontFamily:"monospace",
               outline:"none",marginBottom:"8px"}}/>
@@ -1462,6 +1469,10 @@ function ScreenerFetchBar() {
       if (res.status === 204) {
         setStatus("ok");
         setTimeout(() => setStatus("idle"), 10000);
+      } else if (res.status === 401) {
+        localStorage.removeItem("gh_pat");
+        setToken("");
+        throw new Error("Token GitHub inválido ou expirado — foi removido. Clica de novo para introduzir um novo.");
       } else {
         const j = await res.json().catch(() => ({}));
         throw new Error(j.message || `HTTP ${res.status}`);
@@ -1544,15 +1555,16 @@ function ScreenerFetchBar() {
               GitHub Personal Access Token
             </div>
             <div style={{fontSize:"9px",color:"#6b7280",marginBottom:"10px",lineHeight:1.6}}>
-              Scope necessário: <span style={{color:"#2962ff",fontFamily:"monospace"}}>repo</span>.{" "}
-              <a href="https://github.com/settings/tokens/new?scopes=repo&description=Portfolio+Screener"
+              Recomendado: token <i>fine-grained</i> só para este repositório, com permissão{" "}
+              <span style={{color:"#2962ff",fontFamily:"monospace"}}>Actions: Read and write</span>.{" "}
+              <a href="https://github.com/settings/personal-access-tokens/new"
                 target="_blank" rel="noopener" style={{color:"#2962ff",textDecoration:"none"}}>
                 Criar token ↗
               </a>
             </div>
             <input autoFocus value={patInput} onChange={e => setPatInput(e.target.value)}
               onKeyDown={e => e.key === "Enter" && handlePatSave()}
-              type="password" placeholder="ghp_xxxxxxxxxxxx"
+              type="password" placeholder="github_pat_… ou ghp_…"
               style={{width:"100%",background:"#131722",border:"1px solid #2a3042",borderRadius:"6px",
                 padding:"6px 8px",color:"#c8ccd4",fontSize:"10px",fontFamily:"monospace",
                 outline:"none",marginBottom:"8px"}}/>
@@ -1986,8 +1998,8 @@ function ScreenerView() {
           {allTickers.length === 0 && (
             <div style={{fontSize:"10px",color:"#3d4760",textAlign:"center",maxWidth:"300px",lineHeight:1.7}}>
               Os dados são obtidos via GitHub Actions (~1-2 min).{" "}
-              Precisas de um token GitHub com scope{" "}
-              <span style={{color:"#2962ff",fontFamily:"monospace"}}>repo</span>.
+              Precisas de um token GitHub com permissão{" "}
+              <span style={{color:"#2962ff",fontFamily:"monospace"}}>Actions: Read and write</span>.
             </div>
           )}
           {hidden.length > 0 && (
