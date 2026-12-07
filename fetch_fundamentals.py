@@ -47,6 +47,28 @@ def div_cagr_5y(t):
         return round(((recent[yrs[-1]]/recent[yrs[0]])**(1/n)-1)*100, 2)
     except: return None
 
+def norm_div_yield(info):
+    """Dividend yield em % (ex.: 0.42 = 0,42%), ou None se não paga dividendo.
+    O yfinance mudou o formato de 'dividendYield' (antes fracção 0.0042, agora
+    já em % 0.42). Um limite fixo falha nos yields baixos (0.2% virava 20%), por
+    isso o formato é decidido comparando com 'trailingAnnualDividendYield',
+    que continua a vir em fracção."""
+    dy   = info.get("dividendYield")
+    tady = info.get("trailingAnnualDividendYield")
+    if dy is None:
+        out = pct_dec(tady)
+    elif tady:
+        ref = float(tady) * 100
+        out = sr(dy) if abs(dy - ref) <= abs(dy * 100 - ref) else pct_dec(dy)
+    else:
+        out = sr(dy)        # formato actual do yfinance (já em %)
+    return out if out else None   # 0 → não paga dividendo
+
+def positive(v):
+    """None para valores ≤ 0 onde zero/negativo não tem significado
+    (P/E com prejuízo, margem bruta de bancos que o Yahoo devolve como 0)."""
+    return v if v is not None and v > 0 else None
+
 def buyback_yield(t, mkt_cap):
     try:
         if not mkt_cap or mkt_cap <= 0: return None
@@ -74,14 +96,7 @@ for p in positions:
         t = yf.Ticker(yf_sym)
         info = t.info
         mkt_cap = info.get("marketCap")
-        dy = info.get("dividendYield")
-        if dy is None:
-            div_yield = pct_dec(info.get("trailingAnnualDividendYield"))
-        elif dy > 0.2:
-            div_yield = sr(dy)
-        else:
-            div_yield = pct_dec(dy)
-        if div_yield == 0.0: div_yield = None
+        div_yield = norm_div_yield(info)
         fcf = info.get("freeCashflow")
         rev = info.get("totalRevenue")
         bb = buyback_yield(t, mkt_cap)
@@ -105,14 +120,17 @@ for p in positions:
         results[ticker] = {
             "marketCap":        fmt_large(mkt_cap),
             "totalDebt":        fmt_large(info.get("totalDebt")),
-            "grossMargin":      pct_dec(info.get("grossMargins")),
+            # Bancos não têm custo das vendas: o Yahoo devolve margem bruta 0
+            "grossMargin":      positive(pct_dec(info.get("grossMargins"))),
             "netMargin":        pct_dec(info.get("profitMargins")),
-            "pe":               sr(info.get("trailingPE") or info.get("forwardPE"), 1),
+            # P/E só faz sentido com lucro positivo
+            "pe":               positive(sr(info.get("trailingPE") or info.get("forwardPE"), 1)),
             "roe":              pct_dec(info.get("returnOnEquity")),
             "divYield":         div_yield,
             "buybackYield":     bb,
             "shareholderYield": sh,
-            "payoutRatio":      pct_dec(info.get("payoutRatio")),
+            # Sem dividendo, o payout não se aplica (o Yahoo devolve 0)
+            "payoutRatio":      pct_dec(info.get("payoutRatio")) if div_yield else None,
             "fcfYield":         sr(fcf/mkt_cap*100) if fcf and mkt_cap and mkt_cap > 0 else None,
             "divCagr5y":        div_cagr_5y(t),
             "revenueGrowth":    rev_growth,
