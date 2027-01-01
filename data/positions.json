@@ -65,8 +65,8 @@
     "exchange": "NASDAQ",
     "qty": 12.0,
     "avgPrice": 139.5267,
-    "curPrice": 134.7,
-    "ppl": -4.53,
+    "curPrice": 134.44,
+    "ppl": -6.71,
     "cur": "$",
     "buyDates": [
       "2026-11-17",
@@ -102,8 +102,8 @@
     "exchange": "NYSE",
     "qty": 4.210928,
     "avgPrice": 141.6006,
-    "curPrice": 172.43,
-    "ppl": 173.48,
+    "curPrice": 172.48,
+    "ppl": 174.03,
     "cur": "$",
     "buyDates": [
       "2026-06-03",
@@ -184,7 +184,7 @@
     "qty": 88.132205,
     "avgPrice": 1021.8486,
     "curPrice": 1478.0,
-    "ppl": 516.72,
+    "ppl": 514.77,
     "cur": "p",
     "buyDates": [
       "2024-10-14",
@@ -222,8 +222,8 @@
     "exchange": "",
     "qty": 45.770627,
     "avgPrice": 26.5819,
-    "curPrice": 23.4,
-    "ppl": -45.83,
+    "curPrice": 23.22,
+    "ppl": -53.13,
     "cur": "$",
     "buyDates": [
       "2026-06-25",
@@ -273,8 +273,8 @@
     "exchange": "",
     "qty": 4.0,
     "avgPrice": 337.36,
-    "curPrice": 305.06,
-    "ppl": -47.23,
+    "curPrice": 304.84,
+    "ppl": -47.48,
     "cur": "$",
     "buyDates": [
       "2026-11-06"
@@ -288,8 +288,8 @@
     "exchange": "",
     "qty": 13.0,
     "avgPrice": 84.3354,
-    "curPrice": 85.58,
-    "ppl": 69.84,
+    "curPrice": 86.06,
+    "ppl": 76.28,
     "cur": "$",
     "buyDates": [
       "2026-11-06"
@@ -303,8 +303,8 @@
     "exchange": "",
     "qty": 7.0,
     "avgPrice": 151.1757,
-    "curPrice": 85.87,
-    "ppl": -385.37,
+    "curPrice": 85.28,
+    "ppl": -389.0,
     "cur": "$",
     "buyDates": [
       "2026-11-11",
@@ -319,8 +319,8 @@
     "exchange": "",
     "qty": 3.0,
     "avgPrice": 247.8367,
-    "curPrice": 221.45,
-    "ppl": -43.7,
+    "curPrice": 224.49,
+    "ppl": -34.74,
     "cur": "$",
     "buyDates": [
       "2026-11-12",
@@ -335,8 +335,8 @@
     "exchange": "",
     "qty": 5.0,
     "avgPrice": 138.128,
-    "curPrice": 149.59,
-    "ppl": 76.39,
+    "curPrice": 152.92,
+    "ppl": 92.53,
     "cur": "$",
     "buyDates": [
       "2026-11-16",
@@ -351,8 +351,8 @@
     "exchange": "NYSE",
     "qty": 75.0,
     "avgPrice": 13.42,
-    "curPrice": 12.47,
-    "ppl": -38.77,
+    "curPrice": 12.58,
+    "ppl": -30.51,
     "cur": "$",
     "buyDates": [
       "2026-11-30"
